@@ -1,0 +1,43 @@
+.phones{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.phone{
+  width: 250px;
+  height: 350px;
+  margin: 20px;
+  background-color: rgb(246, 239, 239);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.phone img{
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+  margin: 10px;
+}
+
+.description{
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10px;
+}
+
+.left{
+  text-align: left;
+}
+
+.right{
+  text-align: right;
+  font-weight: bold;
+  font-size: 20px;
+  color: green;
+  display: flex;
+  align-items: center;
+}
+
